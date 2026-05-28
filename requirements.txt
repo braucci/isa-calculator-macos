@@ -1,0 +1,9 @@
+# Dipendenze Python per ISA Calculator (PySide6)
+# Installazione:  python3 -m pip install -r requirements.txt
+
+PySide6>=6.6
+matplotlib>=3.7
+numpy>=1.24
+
+# Solo per la build del bundle .app (non necessario per l'esecuzione da sorgenti)
+pyinstaller>=6.0
